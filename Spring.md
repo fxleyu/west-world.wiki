@@ -69,6 +69,9 @@ Spring 使用 `ThreadLocal` 解决线程安全问题
 - BeanWrapper 提供统一的 get 和 set 方法
 - ApplicationContext 提供框架的实现，包括 BeanFactory 的所有功能
 
+## 10、Spring 容器如何加载的？
+
+
 # Spring AOP
 ## 1、什么是 AOP？
 ## 2、AOP 基本概念 
